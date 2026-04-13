@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <em>Almanya merkezli, Türk-Alman köklerine sahip bir dijital mühendislik stüdyosu.</em><br/>
-  <em>A German-based digital engineering studio with Turkish-German roots.</em>
+  A German-based digital engineering studio with Turkish-German roots.<br/>
+  We craft premium web experiences, scalable e-commerce platforms, and data-driven solutions.
 </p>
 
 <p align="center">
@@ -21,58 +21,58 @@
 
 ---
 
-## 🏢 Hakkımızda | About Us
+## About Us
 
-**Tem Craft Tech**, Almanya'nın Nordrhein-Westfalen eyaletinde, Schöppingen'de faaliyet gösteren bir dijital çözümler stüdyosudur. Türk-Alman mühendislik geleneğini modern web teknolojileriyle birleştirerek, startuplardan kurumsal firmalara kadar geniş bir müşteri yelpazesine hizmet veriyoruz.
+**Tem Craft Tech** is a digital solutions studio headquartered in Schöppingen, North Rhine-Westphalia, Germany. We blend Turkish-German engineering heritage with modern web technologies to deliver high-performance digital products — from cinematic corporate websites to full-stack SaaS platforms and data engineering pipelines.
 
-**Tem Craft Tech** is a digital solutions studio based in Schöppingen, North Rhine-Westphalia, Germany. We combine Turkish-German engineering heritage with cutting-edge web technologies, serving clients ranging from startups to enterprise organizations.
+We serve a diverse portfolio of clients, including tech startups, SMEs, e-commerce brands, and enterprise organizations across Europe.
 
 ---
 
-## 💼 Hizmetlerimiz | Our Services
+## Our Services
 
 <table>
   <tr>
     <td align="center" width="25%">
-      <strong>🌐 Web Geliştirme</strong><br/>
-      <sub>Bireysel & Kurumsal Web Siteleri</sub>
+      <strong>🌐 Custom Websites</strong><br/>
+      <sub>Corporate & landing pages built with modern frameworks</sub>
     </td>
     <td align="center" width="25%">
-      <strong>🛒 E-Ticaret</strong><br/>
-      <sub>Ölçeklenebilir Online Mağazalar</sub>
+      <strong>🛒 E-Commerce</strong><br/>
+      <sub>Scalable online stores with payment & shipping integrations</sub>
     </td>
     <td align="center" width="25%">
-      <strong>📱 Mobil Uygulama</strong><br/>
-      <sub>iOS & Android Geliştirme</sub>
+      <strong>📱 Mobile Apps</strong><br/>
+      <sub>Cross-platform iOS & Android development</sub>
     </td>
     <td align="center" width="25%">
-      <strong>📊 Veri Bilimi</strong><br/>
-      <sub>Analiz & Veri Mühendisliği</sub>
+      <strong>📊 Data Science</strong><br/>
+      <sub>Analytics, data engineering & visualization</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <strong>🔍 SEO Optimizasyonu</strong><br/>
-      <sub>Arama Motoru Stratejileri</sub>
+      <strong>🔍 SEO Optimization</strong><br/>
+      <sub>Technical SEO, performance audits & search strategy</sub>
     </td>
     <td align="center">
-      <strong>🎨 UX/UI Tasarım</strong><br/>
-      <sub>Kullanıcı Deneyimi Odaklı</sub>
+      <strong>🎨 UX/UI Design</strong><br/>
+      <sub>User-centered interfaces with premium aesthetics</sub>
     </td>
     <td align="center">
-      <strong>⚙️ API Geliştirme</strong><br/>
-      <sub>RESTful & GraphQL Entegrasyonlar</sub>
+      <strong>⚙️ API Development</strong><br/>
+      <sub>RESTful & GraphQL backends, third-party integrations</sub>
     </td>
     <td align="center">
-      <strong>🖥️ Hosting & Bakım</strong><br/>
-      <sub>Sunucu Yönetimi & Destek</sub>
+      <strong>🖥️ Hosting & Maintenance</strong><br/>
+      <sub>Server management, monitoring & ongoing support</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🛠 Teknoloji Yığınımız | Our Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
@@ -93,59 +93,65 @@
 
 ---
 
-## 👥 Ekibimiz | Our Team
+## Our Team
 
-| | İsim | Rol | Uzmanlık | Bağlantılar |
+| | Name | Role | Expertise | Links |
 |---|---|---|---|---|
 | 👨‍💻 | **Murat Hudavendigar Oncu** | Frontend Developer | React · TypeScript · Next.js · Node.js · C# · Python | [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/murathudavendigaroncu/) |
 | 👨‍💻 | **Talha Seven** | Full Stack Developer | React · Next.js · Node.js · Express · Tailwind CSS · UI/UX | [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talhaseven/) |
-| 📋 | **Enes Öz** | Customer Relations & Project Coordinator | Project Management · Client Strategy · Agile/Scrum · Business Development | [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enes-%C3%B6z-9ab43423b/) |
+| 📋 | **Enes Öz** | Customer Relations & Project Coordinator | Project Management · Client Strategy · Agile/Scrum · Business Dev | [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enes-%C3%B6z-9ab43423b/) |
 
 ---
 
-## 📍 Şirket Bilgileri | Company Information
+## Company Details
 
+```
+🏢  Tem Craft Tech
+📌  Mühlenstieg 1 B, 48624 Schöppingen, Germany
+📧  info@temcrafttech.com
+🌐  https://temcrafttech.com
+📂  Company Type: Einzelunternehmer (Sole Proprietorship)
+👤  Owner: Enes Öz
+```
 
 ---
 
-## 🌍 Dil Desteği | Language Support
+## By the Numbers
 
-Projelerimiz ve web sitelerimiz çok dilli olarak sunulmaktadır:
+<p align="center">
+  <img src="https://img.shields.io/badge/Projects-50+-4ade80?style=for-the-badge&labelColor=1a1a2e" alt="50+ Projects" />
+  <img src="https://img.shields.io/badge/Clients-30+-60a5fa?style=for-the-badge&labelColor=1a1a2e" alt="30+ Clients" />
+  <img src="https://img.shields.io/badge/Combined_Experience-15+_Years-a78bfa?style=for-the-badge&labelColor=1a1a2e" alt="15+ Years" />
+</p>
+
+---
+
+## Multilingual Support
+
+Our projects and websites are delivered with full internationalization support:
 
 | 🇩🇪 Deutsch | 🇬🇧 English | 🇹🇷 Türkçe |
 |:---:|:---:|:---:|
-| Varsayılan dil | Full support | Tam destek |
+| Default | Full support | Full support |
 
 ---
 
-## 📈 Rakamlarla Biz | By the Numbers
+## Get in Touch
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Projeler-50+-4ade80?style=for-the-badge&labelColor=1a1a2e" alt="50+ Projects" />
-  <img src="https://img.shields.io/badge/Müşteriler-30+-60a5fa?style=for-the-badge&labelColor=1a1a2e" alt="30+ Clients" />
-  <img src="https://img.shields.io/badge/Toplam_Deneyim-15+_Yıl-a78bfa?style=for-the-badge&labelColor=1a1a2e" alt="15+ Years" />
-</p>
-
----
-
-## 📬 Bizimle İletişime Geçin | Get in Touch
-
-Dijital projenizi hayata geçirmek mi istiyorsunuz? Bize ulaşın!
-
-Want to bring your digital project to life? Reach out to us!
+Ready to bring your digital project to life? We'd love to hear from you.
 
 <p align="center">
   <a href="mailto:info@temcrafttech.com"><img src="https://img.shields.io/badge/Email-info@temcrafttech.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://temcrafttech.com/de/kontakt"><img src="https://img.shields.io/badge/Kontaktformular-temcrafttech.com-4ade80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Contact Form" /></a>
+  <a href="https://temcrafttech.com/en/contact"><img src="https://img.shields.io/badge/Contact_Form-temcrafttech.com-4ade80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Contact Form" /></a>
 </p>
 
 <p align="center">
-  ⏱️ <strong>24–48 Saat</strong> içinde yanıt · 🇪🇺 <strong>AB standartlarında</strong> hizmet kalitesi
+  ⏱️ <strong>Response within 24–48h</strong> · 🇪🇺 <strong>EU-based delivery standards</strong>
 </p>
 
 ---
 
 <p align="center">
-  <sub>© 2026 Tem Craft Tech — Schöppingen, Deutschland</sub><br/>
+  <sub>© 2026 Tem Craft Tech — Schöppingen, Germany</sub><br/>
   <sub>Crafting digital excellence with Turkish-German precision. 🚀</sub>
 </p>
